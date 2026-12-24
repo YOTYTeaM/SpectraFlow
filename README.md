@@ -38,10 +38,9 @@ Evaluated on the full GoPro test set (1,111 images at `1280x720`). GMACs are mea
 - **SpectraFlow v1** (`SpectraFlow_v1_iter1.26M`): 600 epochs (~1.26M crops), configurable `fuse_kernel_size` (`3` default, `1` pointwise), lowest memory footprint (~178 MB at 720p, ~1.57 GB at 4K). Standard 2D Python (`skimage`) SSIM: `0.9098`.
 - **SpectraFlow v2** (`SpectraFlow_v2_iter2.1M`): 1,000 epochs (~2.1M crops), `1x1` fuse + 2x `RefineBlock` at full resolution, higher accuracy and lower GMACs. Standard 2D Python (`skimage`) SSIM: `0.9167`.
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;assets/spectraflow_gopro_benchmark.png&quot; width=&quot;49%&quot; /&gt;
-  &lt;img src=&quot;assets/spectraflow_gopro_params.png&quot; width=&quot;49%&quot; /&gt;
-&lt;/p&gt;
+| PSNR vs. GMACs | PSNR vs. Parameters |
+| :---: | :---: |
+| <img src="assets/spectraflow_gopro_benchmark.png" width="420" alt="PSNR vs. GMACs"> | <img src="assets/spectraflow_gopro_params.png" width="420" alt="PSNR vs. Parameters"> |
 
 ## Installation
 
