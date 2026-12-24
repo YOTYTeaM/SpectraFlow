@@ -1,9 +1,13 @@
 # SpectraFlow
 
-# SpectraFlow
-
-[[https://colab.research.google.com/assets/colab-badge.svg]](https://colab.research.google.com/github/YOTYTeaM/SpectraFlow/blob/main/demo.ipynb)
-[[https://img.shields.io/badge/License-MIT-blue.svg]](LICENSE)
+<p>
+  <a href="https://colab.research.google.com/github/YOTYTeaM/SpectraFlow/blob/main/demo.ipynb">
+    <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
+  </a>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT">
+  </a>
+</p>
 
 SpectraFlow is a lightweight, single-scale (`1/4`) architecture for single-image motion deblurring. Instead of a multi-scale U-Net backbone, it uses a dual-stream encoder (`DetailStem` + MDTA `GlobalContextEncoder`), an isotropic trunk with integral-image `LocalAvgPool` channel attention to eliminate train/test resolution mismatch, and an ICNR-initialized decoder.
 
@@ -11,11 +15,9 @@ SpectraFlow is a lightweight, single-scale (`1/4`) architecture for single-image
 
 Comparison on a GoPro test image (`1280x720`).
 
-[demo_1026.mp4](assets/demo_1026.mp4)
-
-### Blurry Input
-
-![sample_1026.png](assets/sample_1026.png)
+| <img src="./assets/demo_1026.gif" width="420" alt="SpectraFlow Demo"> | <img src="./assets/sample_1026.png" width="420" alt="Blurry Input"> |
+| :---: | :---: |
+| Deblurring Demo | Blurry Input |
 
 ## GoPro Benchmark
 
