@@ -110,10 +110,10 @@ python export_weights.py --ckpt runs/spectraflow/checkpoints/best.ckpt --out Spe
 
 ## Pretrained Weights
 
-Download from [Releases (v1.0.0)](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FYOTYTeaM%2FSpectraFlow%2Freleases%2Ftag%2Fv1.0.0):
+Download from [Releases (v1.0.0)](https://github.com/YOTYTeaM/SpectraFlow/releases/tag/v1.0.0):
 - `SpectraFlow_v1_iter1.26M.pth`
 - `SpectraFlow_v2_iter2.1M.pth`
 
 ## License
 
-This project is released under the [MIT License](https://www.google.com/search?q=LICENSE).
+This project is released under the [MIT License](./LICENSE).
