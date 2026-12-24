@@ -1,0 +1,15 @@
+# Core inference
+torch>=2.0
+pillow
+numpy
+
+# Evaluation & training
+opencv-python
+scipy
+scikit-image
+tqdm
+pytorch-lightning>=2.0
+torchmetrics>=1.0
+pytorch-msssim
+albumentations
+wandb
